@@ -111,9 +111,9 @@ function paintSky(p){const f=p*(skies.length-1),i=Math.min(skies.length-2,f|0),t
 const g=sx.createLinearGradient(0,0,0,sky.height);g.addColorStop(0,c(0));g.addColorStop(1,c(1));sx.fillStyle=g;sx.fillRect(0,0,sky.width,sky.height)}
 // hero: droplets gather into words
 const cv=$("dots"),cx=cv.getContext("2d");let W,H,pts=[];
-function sample(text,n){const o=document.createElement("canvas");o.width=W;o.height=H;const g=o.getContext("2d");let s=H*.3;
+function sample(text,n){const o=document.createElement("canvas");o.width=W;o.height=H;const g=o.getContext("2d");let s=H*.23;
 g.font=`800 ${s}px "Anek Telugu",sans-serif`;s*=Math.min(1,W*.86/g.measureText(text).width);g.font=`800 ${s}px "Anek Telugu",sans-serif`;
-g.textAlign="center";g.textBaseline="middle";g.fillText(text,W/2,H*.32);const d=g.getImageData(0,0,W,H).data,all=[];
+g.textAlign="center";g.textBaseline="middle";g.fillText(text,W/2,H*.35);const d=g.getImageData(0,0,W,H).data,all=[];
 for(let y=0;y<H;y+=3)for(let x=0;x<W;x+=3)if(d[(y*W+x)*4+3]>128)all.push([x,y]);
 return Array.from({length:n},()=>all.length?all[Math.random()*all.length|0]:[W/2,H/2])}
 function build(){W=cv.clientWidth;H=cv.clientHeight;cv.width=W;cv.height=H;const n=W<700?2200:6000,a=sample("ఆయ్!",n),b=sample("గోదారోళ్ళు",n);
