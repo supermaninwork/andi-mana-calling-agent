@@ -1,38 +1,32 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Andi - Mana calling agent</title><meta name="description" content="A Telugu-first AI calling agent for local businesses. Early preview.">
+<title>Andi - Mana calling agent | Telugu AI voice agent</title><meta name="description" content="A Telugu-first AI calling agent for local businesses. Early preview.">
 <style>
-  :root{--r:#8a2c0d;--bg:#faf7f2}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:#231a16;line-height:1.55}
-  main,header,footer{max-width:900px;margin:auto;padding:20px}header b{font-size:22px;color:var(--r)}
-  h1{font-size:clamp(34px,7vw,60px);line-height:1.1;margin:36px 0 12px}h1 span{color:var(--r)}
-  .tag{display:inline-block;border:1px solid var(--r);color:var(--r);border-radius:99px;padding:2px 12px;font-size:13px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.card{background:#fff;border:1px solid #e8dfd2;border-radius:14px;padding:18px}
-  .card h3{margin:0 0 6px}.chat p{max-width:80%;padding:10px 14px;border-radius:14px;background:#fff;border:1px solid #e8dfd2}.chat p.u{margin-left:auto;background:#f6e4d8}
-  footer{color:#6b5d55;font-size:14px;margin-top:40px}
-  </style></head><body>
-    <header><b>Andi · అండి</b></header>
-  <main>
-    <span class="tag">Early preview</span>
-    <h1>మన భాషలో మాట్లాడే <span>calling agent</span></h1>
-  <p>Andi is a Telugu-first AI voice agent for local businesses: it greets the customer, answers from the facts you give it, and notes down what they want. Today it works as a browser demo; phone calling is not live yet.</p>
-  <h2>Sample conversation <small>(illustration)</small></h2>
-  <div class="chat">
-  <p>నమస్తే అండి! నేను Andi, AI assistant ని. Furniture గురించి enquiry చేశారు కదా... ఇప్పుడు మాట్లాడొచ్చా?</p>
-  <p class="u">హా, ఒక sofa కావాలి అండి.</p>
-  <p>సరే అండి. ఎంత మంది కూర్చునేలా కావాలి?</p>
-  </div>
-  <h2>What it does today</h2>
-  <div class="grid">
-  <div class="card"><h3>Natural Telugu</h3>Everyday Telugu mixed with English, with a choice of voices, speaking speed and Telangana or Andhra style.</div>
-  <div class="card"><h3>Your facts only</h3>Answers from what you type in, and is told not to invent prices.</div>
-  <div class="card"><h3>Lead lists</h3>Add leads by CSV or API, with retry times and calling hours of 9 AM to 8 PM.</div>
-  <div class="card"><h3>Call notes</h3>Outcome, summary and the details you asked it to collect, downloadable as CSV.</div>
-  <div class="card"><h3>Respects "no"</h3>Keeps a do-not-call list, and you can upload your own block list.</div>
-  <div class="card"><h3>Callbacks and visits</h3>Re-queues a lead for the time they asked and gives you a calendar file.</div>
-  <div class="card"><h3>WhatsApp follow-up</h3>One tap opens a ready message for you to send.</div>
-  <div class="card"><h3>Honest</h3>Says it is an AI when asked.</div>
-  </div>
-  <h2>Coming next</h2>
-  <p>Real phone calls on a registered number, incoming calls and WhatsApp follow-ups.</p>
-  </main>
-  <footer>Andi - Mana calling agent · Hyderabad</footer>
-  </body></html>
+:root{--r:#8a2c0d;--bg:#faf7f2;--ink:#231a16;--line:#e8dfd2}*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.w{max-width:1040px;margin:auto;padding:0 20px}nav{position:sticky;top:0;background:#faf7f2ee;border-bottom:1px solid var(--line);z-index:2}
+nav .w{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}nav b{color:var(--r);font-size:21px;margin-right:auto}
+a{color:var(--r)}nav a{text-decoration:none;color:var(--ink);font-size:15px}.btn{display:inline-block;background:var(--r);color:#fff!important;padding:11px 20px;border-radius:99px;text-decoration:none;font-weight:600}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.12;margin:56px 0 16px}h1 span{color:var(--r)}h2{font-size:30px;margin:0 0 20px}section{padding:56px 0;scroll-margin-top:60px}
+.lead{font-size:19px;max-width:640px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.card h3{margin:0 0 6px}.card p{margin:0}em{font-size:12px;font-style:normal;color:var(--r);border:1px solid var(--r);border-radius:99px;padding:1px 9px;display:inline-block;margin-top:10px}
+input[name=u]{position:absolute;opacity:0}label{display:inline-block;border:1px solid var(--r);border-radius:99px;padding:6px 16px;margin:0 8px 10px 0;cursor:pointer;color:var(--r)}
+input:checked+label{background:var(--r);color:#fff}input:focus-visible+label{outline:3px solid #e0a080}.chat{display:none;max-width:560px}#u0:checked~.c0{display:block}#u1:checked~.c1{display:block}#u2:checked~.c2{display:block}#u3:checked~.c3{display:block}
+.chat p{max-width:82%;padding:11px 15px;border-radius:16px;background:#fff;border:1px solid var(--line)}.chat p.me{margin-left:auto;background:#f6e4d8}
+pre{background:#231a16;color:#f6e4d8;padding:18px;border-radius:14px;overflow-x:auto;font-size:13px}details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:#6b5d55}
+</style></head><body>
+<nav><div class="w"><b>Andi · అండి</b><a href="#how">How it works</a><a href="#features">Features</a><a href="#uses">Use cases</a><a href="#api">API</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div></nav>
+<main class="w">
+<section><h1>మన భాషలో మాట్లాడే <span>calling agent</span></h1><p class="lead">Andi is a Telugu-first AI voice agent for local businesses. It greets your customer, answers from your facts and notes what they want. Early preview.</p><a class="btn" href="mailto:supermaninwork@gmail.com?subject=Andi%20early%20access">Get early access</a></section>
+<section id="how"><h2>How it works</h2><div class="grid"><div class="card"><h3>1. Describe your business</h3><p>Type the greeting, what to say, your facts and the details to collect.</p></div><div class="card"><h3>2. Add your leads</h3><p>Upload a CSV or send them from your own form through the API.</p></div><div class="card"><h3>3. Andi talks</h3><p>It speaks everyday Telugu, asks one question at a time and notes the answers.</p></div><div class="card"><h3>4. You follow up</h3><p>See the outcome and summary, then send WhatsApp or book the visit.</p></div></div></section>
+<section id="features"><h2>Features</h2><div class="grid"><div class="card"><h3>Everyday Telugu</h3><p>Telugu mixed with English, in Telangana, Andhra or neutral style.</p></div><div class="card"><h3>37 voices</h3><p>Preview them and set the speaking speed.</p></div><div class="card"><h3>Your facts only</h3><p>Answers from what you give it, and is told not to invent prices.</p></div><div class="card"><h3>Lead lists</h3><p>CSV upload, API intake and retries.</p></div><div class="card"><h3>Call notes</h3><p>Outcome, summary and captured details, exported as CSV.</p></div><div class="card"><h3>Callbacks</h3><p>Re-queues the lead and gives you a calendar file.</p></div><div class="card"><h3>WhatsApp follow-up</h3><p>One tap opens a ready message.</p></div><div class="card"><h3>Do-not-call</h3><p>Remembers a no and accepts your block list.</p></div><div class="card"><h3>Calling hours</h3><p>9 AM to 8 PM IST.</p></div><div class="card"><h3>Phone calls</h3><p>Outbound test calls are being set up.</p><em>Coming soon</em></div><div class="card"><h3>Incoming calls</h3><p>Andi answers your business line.</p><em>Coming soon</em></div><div class="card"><h3>Calendar sync</h3><p>Visits added to your calendar automatically.</p><em>Coming soon</em></div></div></section>
+<section id="uses"><h2>Use cases</h2><p>Sample conversations, for illustration.</p><input type="radio" name="u" id="u0" checked><label for="u0">Furniture</label><input type="radio" name="u" id="u1"><label for="u1">Real estate</label><input type="radio" name="u" id="u2"><label for="u2">Clinic</label><input type="radio" name="u" id="u3"><label for="u3">Coaching</label><div class="chat c0"><p>నమస్తే అండి, Andi AI assistant ని. Sofa గురించి అడిగారు కదా?</p><p class="me">హా, ఒక sofa కావాలి.</p><p>సరే అండి. ఎంత మంది కూర్చునేలా కావాలి?</p></div><div class="chat c1"><p>నమస్తే అండి, Andi AI assistant ని. Flat enquiry గురించి మాట్లాడొచ్చా?</p><p class="me">2BHK చూస్తున్నాం.</p><p>మంచిది అండి. ఏ area లో చూస్తున్నారు?</p></div><div class="chat c2"><p>నమస్తే అండి, Andi AI assistant ని. Appointment కావాలా?</p><p class="me">రేపు వస్తాను.</p><p>సరే అండి. ఉదయమా, సాయంత్రమా?</p></div><div class="chat c3"><p>నమస్తే అండి, Andi AI assistant ని. Course గురించి enquiry చేశారు కదా?</p><p class="me">Fees ఎంత?</p><p>ఏ course కోసం అండి?</p></div></section>
+<section id="api"><h2>Send leads from your own form</h2><pre>POST /api/lead/AGENT_ID
+X-Andi-Secret: your-agent-secret
+Content-Type: application/json
+
+{"name": "Ravi", "phone": "PHONE_NUMBER", "interest": "sofa"}</pre><p>Add a webhook address to receive the outcome and transcript, signed in the <code>X-Andi-Signature</code> header.</p></section>
+<section id="pricing"><h2>Pricing</h2><div class="grid"><div class="card"><h3>Early preview</h3><p><b style="font-size:34px">₹0</b></p><p>Browser demo, voices, leads and call notes.</p></div><div class="card"><h3>Phone calling</h3><p>Priced after a registered calling number is in place.</p><em>Coming soon</em></div></div></section>
+<section id="faq"><h2>Questions</h2><details><summary>Does it make real phone calls today?</summary><p>Not for customers yet. The browser demo works; phone calling is in testing.</p></details><details><summary>Will callers know it is AI?</summary><p>It says it is an AI assistant when asked.</p></details><details><summary>Which languages?</summary><p>Telugu first, including the English words people naturally use.</p></details><details><summary>What do I need before calling customers?</summary><p>A registered calling number, DLT registration and do-not-disturb checks.</p></details><details><summary>What does it cost?</summary><p>Free while in early preview. Paid plans are not set yet.</p></details></section>
+</main><footer><div class="w">Andi - Mana calling agent · Hyderabad · <a href="mailto:supermaninwork@gmail.com?subject=Andi%20early%20access">Contact</a></div></footer>
+</body></html>
